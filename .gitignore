@@ -1,0 +1,22 @@
+# Large data files
+creditcard.csv
+*.csv
+
+# Common data file extensions
+*.xlsx
+*.xls
+*.json
+*.xml
+*.sql
+*.db
+*.sqlite
+*.sqlite3
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
