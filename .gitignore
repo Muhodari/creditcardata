@@ -1,6 +1,6 @@
-# Large data files
-creditcard.csv
-*.csv
+# Large data files (now handled by Git LFS)
+# creditcard.csv - tracked with Git LFS
+# *.csv - tracked with Git LFS
 
 # Common data file extensions
 *.xlsx
